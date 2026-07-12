@@ -23,7 +23,7 @@ I spent most of my bachelor's building websites, then got pulled toward machine 
 - 🫀 **[Gut2Heart](https://github.com/KIselborn/curatime-hackaton-challenge-5a)** — predicting cardiovascular risk from gut microbiome data. Owned the Gut Aging Index (LightGBM) module + Optuna-tuned classifier. **AUC 0.847, Balanced Accuracy 0.795** — placed **2nd of 6 teams** at curAHack 2026 (DFKI).
 - 📈 **[Time-Series Anomaly Detection](https://github.com/purnanandiganaa-alt/ts-anomaly-detection)** — Isolation Forest + CNN autoencoder hybrid ensemble on multivariate sensor data. Ongoing, active Codabench entry.
 - 🎓 **[Enhanced E-Learning Platform](https://github.com/purna5240/Final-Combine)** — full-stack platform (React/Node/Express/MongoDB), published in TIJER, April 2024.
-- 🎬 **Movie Recommendation System** — content-based filtering with TF-IDF and cosine similarity.
+- 🎬 **[Movie Recommendation System](https://github.com/purnanandiganaa-alt/movie-recommendation-system#movie-recommendation-system)** — content-based filtering with TF-IDF and cosine similarity.
 
 ### Tech I work with
 
